@@ -14,16 +14,17 @@ and a Tech Lead at **Geojit Technologies**.
 
 ## 🛠️ Technologies I work with
 
-- 🎨 **Frontend:** TypeScript, React, Next.js, TanStack Start, TanStack Query, Tailwind CSS
+- 🎨 **Frontend:** TypeScript, React, Next.js, TanStack Start, TanStack Query, Tailwind CSS, Vite
 - 📲 **Mobile:** React Native, Expo
-- ⚙️ **Backend:** Node.js, NestJS, Fastify, REST APIs, OpenAPI, Zod
-- 🗄️ **Databases:** PostgreSQL, MongoDB, MySQL
-- 🧪 **Testing:** Vitest, Jest, React Testing Library, Pact, E2E testing (e2e.com)
-- ☁️ **Infrastructure and CI:** AWS, Docker, Terraform, Coolify, GitHub Actions, CircleCI
-- 🤖 **AI tools:** Claude Code, OpenAI Codex, GitHub Copilot
+- ⚙️ **Backend:** Node.js, NestJS, Fastify, Express.js, Directus, REST APIs, OpenAPI, Zod
+- 🗄️ **Databases:** PostgreSQL, MongoDB, MySQL, Redis
+- 🧪 **Testing:** Vitest (browser mode), Jest, React Testing Library, Pact, E2E testing (e2e.com)
+- ☁️ **Infrastructure, CI and monitoring:** AWS, Docker, Terraform, Cloudflare Pages, Coolify, GitHub Actions, CircleCI, Datadog
+- 🤖 **AI tools:** Claude Code, OpenAI Codex, GitHub Copilot, CodeRabbit
 
 ## 💬 Let's talk
 
 Happy to chat about full stack architecture, testing at scale and AI-assisted development.
 
 🔗 [Connect on LinkedIn](https://www.linkedin.com/in/george3447/)
+
